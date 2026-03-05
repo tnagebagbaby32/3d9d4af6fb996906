@@ -1,0 +1,367 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.68,0:00:12.56,Default,,0,0,0,,{\i1}Aliens invading Earth for cocoa beans{\i0}
+Dialogue: 0,0:00:12.64,0:00:15.32,Default,,0,0,0,,{\i1}Prized throughout the galaxy{\i0}
+Dialogue: 0,0:00:15.40,0:00:18.88,Default,,0,0,0,,{\i1}They're coming soon, they're coming fast{\i0}
+Dialogue: 0,0:00:18.96,0:00:21.84,Default,,0,0,0,,{\i1}I don't know if we can last{\i0}
+Dialogue: 0,0:00:21.92,0:00:27.04,Default,,0,0,0,,{\i1}So we all need a savior{\i0}\N{\i1}To defend our planet Earth{\i0}
+Dialogue: 0,0:00:51.40,0:00:53.36,Default,,0,0,0,,{\i1}And our hero{\i0}
+Dialogue: 0,0:01:13.80,0:01:15.68,Default,,0,0,0,,{\i1}In the previous episode,{\i0}
+Dialogue: 0,0:01:15.76,0:01:19.80,Default,,0,0,0,,{\i1}evil struck the kid with the weird hat{\i0}\N{\i1}and his friends.{\i0}
+Dialogue: 0,0:01:19.88,0:01:24.32,Default,,0,0,0,,{\i1}All of us were forced to enter{\i0}\N{\i1}the Sleep Monster's dream world.{\i0}
+Dialogue: 0,0:01:24.40,0:01:30.52,Default,,0,0,0,,{\i1}And I've been forced to participate{\i0}\N{\i1}in a deadly game of checkers!{\i0}
+Dialogue: 0,0:01:31.24,0:01:32.44,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:01:36.68,0:01:38.84,Default,,0,0,0,,Why do we have to be checker pieces too?
+Dialogue: 0,0:01:38.92,0:01:40.40,Default,,0,0,0,,This shouldn't be…
+Dialogue: 0,0:01:40.48,0:01:42.64,Default,,0,0,0,,Oh no! What should we do?
+Dialogue: 0,0:01:42.72,0:01:45.08,Default,,0,0,0,,I don't actually know\Nhow to play checkers!
+Dialogue: 0,0:01:45.68,0:01:47.00,Default,,0,0,0,,You don't know how to play?
+Dialogue: 0,0:01:47.08,0:01:49.00,Default,,0,0,0,,Then why did you challenge him\Nto checkers?
+Dialogue: 0,0:01:49.96,0:01:52.92,Default,,0,0,0,,Enough! Let us begin this match!
+Dialogue: 0,0:01:53.00,0:01:53.88,Default,,0,0,0,,Very well!
+Dialogue: 0,0:02:01.72,0:02:03.12,Default,,0,0,0,,Why are you moving my piece?
+Dialogue: 0,0:02:03.20,0:02:05.20,Default,,0,0,0,,That's wrong! That's my piece!
+Dialogue: 0,0:02:05.28,0:02:06.64,Default,,0,0,0,,Huh? I'm wrong?
+Dialogue: 0,0:02:06.72,0:02:08.76,Default,,0,0,0,,This shouldn't be…
+Dialogue: 0,0:02:10.32,0:02:13.88,Default,,0,0,0,,I was just testing your mental fortitude!
+Dialogue: 0,0:02:13.96,0:02:16.92,Default,,0,0,0,,There! Knight Move!
+Dialogue: 0,0:02:18.56,0:02:22.04,Default,,0,0,0,,This is not just someone who can't play,\Nhe has no clue at all.
+Dialogue: 0,0:02:22.12,0:02:25.00,Default,,0,0,0,,Looks like we'll win easily!
+Dialogue: 0,0:02:25.08,0:02:27.20,Default,,0,0,0,,Have you ever played checkers before?
+Dialogue: 0,0:02:27.84,0:02:29.12,Default,,0,0,0,,Isn't it like chess?
+Dialogue: 0,0:02:29.20,0:02:30.28,Default,,0,0,0,,No, it's not!
+Dialogue: 0,0:02:30.36,0:02:33.60,Default,,0,0,0,,So, it's not like chess…\NCan you give me some tips?
+Dialogue: 0,0:02:33.68,0:02:36.64,Default,,0,0,0,,Don't teach him anything! Let him lose!
+Dialogue: 0,0:02:38.52,0:02:42.40,Default,,0,0,0,,Even if he could play,\Nit's not like he can beat me!
+Dialogue: 0,0:02:42.48,0:02:46.36,Default,,0,0,0,,{\an8}Five-time Checkers Champion\Nin the Monster Championship League!
+Dialogue: 0,0:02:46.44,0:02:48.12,Default,,0,0,0,,Monsters play checkers too?
+Dialogue: 0,0:02:48.20,0:02:51.76,Default,,0,0,0,,Of course. What did you think we did\Nwhen we're not fighting Papa Zola?
+Dialogue: 0,0:02:53.28,0:02:54.20,Default,,0,0,0,,Enough talk!
+Dialogue: 0,0:02:54.28,0:02:56.72,Default,,0,0,0,,Let me teach this Papa Football\Na thing or two!
+Dialogue: 0,0:02:56.80,0:02:59.28,Default,,0,0,0,,So I can bully him longer!
+Dialogue: 0,0:03:01.16,0:03:03.24,Default,,0,0,0,,Papa Football?
+Dialogue: 0,0:03:03.32,0:03:04.68,Default,,0,0,0,,Just you wait.
+Dialogue: 0,0:03:04.76,0:03:06.68,Default,,0,0,0,,5 MINUTES LATER…
+Dialogue: 0,0:03:07.32,0:03:08.32,Default,,0,0,0,,Do you understand?
+Dialogue: 0,0:03:09.04,0:03:10.76,Default,,0,0,0,,Easy as pie.
+Dialogue: 0,0:03:10.84,0:03:14.56,Default,,0,0,0,,I'll defeat you for sure after this!
+Dialogue: 0,0:03:14.64,0:03:19.00,Default,,0,0,0,,Arrogant fool! You think you have what\Nit takes to beat a five-time champion?
+Dialogue: 0,0:03:19.08,0:03:23.00,Default,,0,0,0,,I'll be the champion\Nof fighting ugly monsters like you!
+Dialogue: 0,0:03:24.00,0:03:25.52,Default,,0,0,0,,We'll play three games!
+Dialogue: 0,0:03:25.60,0:03:27.16,Default,,0,0,0,,What a bully!
+Dialogue: 0,0:03:27.24,0:03:31.20,Default,,0,0,0,,The winner of two out of three\Nwill be the champion.
+Dialogue: 0,0:03:31.28,0:03:32.80,Default,,0,0,0,,-Ready?\N-Let's begin!
+Dialogue: 0,0:03:32.88,0:03:35.96,Default,,0,0,0,,My spirit has been burning brightly\Nsince yesterday!
+Dialogue: 0,0:03:36.04,0:03:38.16,Default,,0,0,0,,Let us start!
+Dialogue: 0,0:03:38.24,0:03:40.28,Default,,0,0,0,,All right.\NI'll let you make the first move.
+Dialogue: 0,0:03:41.32,0:03:42.80,Default,,0,0,0,,Me? Make the first move?
+Dialogue: 0,0:03:44.64,0:03:47.00,Default,,0,0,0,,Don't cry if you lose!
+Dialogue: 0,0:03:48.24,0:03:50.92,Default,,0,0,0,,You'll regret letting Master\Nmake the first move!
+Dialogue: 0,0:03:51.00,0:03:51.84,Default,,0,0,0,,5 MINUTES LATER…
+Dialogue: 0,0:03:53.44,0:03:54.52,Default,,0,0,0,,We're finished!
+Dialogue: 0,0:03:54.60,0:03:56.28,Default,,0,0,0,,Nothing is finished yet!
+Dialogue: 0,0:03:56.36,0:03:58.84,Default,,0,0,0,,I still have one piece left!
+Dialogue: 0,0:04:05.80,0:04:09.48,Default,,0,0,0,,Yes! You've fallen into my trap!
+Dialogue: 0,0:04:10.60,0:04:12.44,Default,,0,0,0,,I no longer have any pieces!
+Dialogue: 0,0:04:12.52,0:04:14.68,Default,,0,0,0,,I am the winner!
+Dialogue: 0,0:04:16.60,0:04:17.56,Default,,0,0,0,,Why is that?
+Dialogue: 0,0:04:17.64,0:04:19.12,Default,,0,0,0,,I removed all my pieces first!
+Dialogue: 0,0:04:19.20,0:04:21.12,Default,,0,0,0,,Of course it's my victory!
+Dialogue: 0,0:04:21.20,0:04:24.64,Default,,0,0,0,,That's not how you play the game.\NIf you don't have any pieces, you lose!
+Dialogue: 0,0:04:26.72,0:04:28.16,Default,,0,0,0,,He still doesn't get it.
+Dialogue: 0,0:04:28.24,0:04:30.48,Default,,0,0,0,,The first game is won by
+Dialogue: 0,0:04:30.56,0:04:32.44,Default,,0,0,0,,the Sleep Monster!
+Dialogue: 0,0:04:33.64,0:04:35.36,Default,,0,0,0,,SLEEP MONSTER - 1
+Dialogue: 0,0:04:35.44,0:04:38.04,Default,,0,0,0,,If you lose the next game,
+Dialogue: 0,0:04:38.12,0:04:41.08,Default,,0,0,0,,you'll be stuck in here forever!
+Dialogue: 0,0:04:42.68,0:04:45.12,Default,,0,0,0,,If we continue on like this,\Nwe'll definitely lose!
+Dialogue: 0,0:04:45.20,0:04:46.32,Default,,0,0,0,,We have to get out of here!
+Dialogue: 0,0:04:49.52,0:04:51.00,Default,,0,0,0,,Release us!
+Dialogue: 0,0:04:52.28,0:04:54.36,Default,,0,0,0,,A futile effort.
+Dialogue: 0,0:04:54.96,0:04:58.04,Default,,0,0,0,,You can only move when you're moved!
+Dialogue: 0,0:04:58.12,0:05:00.44,Default,,0,0,0,,Curse you!\NYou'll never get away with this!
+Dialogue: 0,0:05:00.52,0:05:03.24,Default,,0,0,0,,What's happening?
+Dialogue: 0,0:05:03.88,0:05:05.60,Default,,0,0,0,,Grandpa? Are you all right?
+Dialogue: 0,0:05:06.92,0:05:08.24,Default,,0,0,0,,Release Tok Aba!
+Dialogue: 0,0:05:08.32,0:05:09.68,Default,,0,0,0,,Sure thing!
+Dialogue: 0,0:05:09.76,0:05:10.96,Default,,0,0,0,,Really?
+Dialogue: 0,0:05:11.04,0:05:15.60,Default,,0,0,0,,Sure, if you replace Papa Zola\Nand beat me at this game.
+Dialogue: 0,0:05:15.68,0:05:17.28,Default,,0,0,0,,Hey, chameleon!
+Dialogue: 0,0:05:17.36,0:05:19.56,Default,,0,0,0,,You can't replace people haphazardly!
+Dialogue: 0,0:05:19.64,0:05:21.60,Default,,0,0,0,,I can win this.
+Dialogue: 0,0:05:21.68,0:05:24.52,Default,,0,0,0,,I was going easy on you just now!
+Dialogue: 0,0:05:24.60,0:05:27.48,Default,,0,0,0,,-There are still two games left!\N-Two games left?
+Dialogue: 0,0:05:28.16,0:05:29.68,Default,,0,0,0,,Two games of checkers, Tok!
+Dialogue: 0,0:05:29.76,0:05:33.68,Default,,0,0,0,,I thought we could win this.
+Dialogue: 0,0:05:33.76,0:05:36.48,Default,,0,0,0,,But you'll lose. How pitiful.
+Dialogue: 0,0:05:36.56,0:05:38.12,Default,,0,0,0,,Checkers, you say!
+Dialogue: 0,0:05:39.04,0:05:40.88,Default,,0,0,0,,Let me replace Papa Zola!
+Dialogue: 0,0:05:41.80,0:05:44.20,Default,,0,0,0,,Can you do this, Tok? Can you even play?
+Dialogue: 0,0:05:44.28,0:05:46.32,Default,,0,0,0,,Of course I can.
+Dialogue: 0,0:05:46.40,0:05:48.84,Default,,0,0,0,,Good. You'll replace Papa Football here.
+Dialogue: 0,0:05:48.92,0:05:50.64,Default,,0,0,0,,It's not like he can play anyway.
+Dialogue: 0,0:05:56.44,0:05:58.40,Default,,0,0,0,,Don't you value your life?
+Dialogue: 0,0:05:58.48,0:06:01.48,Default,,0,0,0,,Shut your trap!\NTok Aba, you'll make the first move.
+Dialogue: 0,0:06:01.56,0:06:04.00,Default,,0,0,0,,-I'll make my first move, okay?\N-All right.
+Dialogue: 0,0:06:14.92,0:06:17.72,Default,,0,0,0,,-Let this old man think for a bit.\N-Be my guest.
+Dialogue: 0,0:06:20.84,0:06:23.24,Default,,0,0,0,,{\i1}Looks like things{\i0}\N{\i1}have taken a turn for the worse.{\i0}
+Dialogue: 0,0:06:23.32,0:06:25.88,Default,,0,0,0,,{\i1}If I move there, he'll capture my piece.{\i0}
+Dialogue: 0,0:06:25.96,0:06:27.84,Default,,0,0,0,,{\i1}And another piece, if I move there too.{\i0}
+Dialogue: 0,0:06:29.04,0:06:31.56,Default,,0,0,0,,Very well.\NI'll use my bait and switch tactic.
+Dialogue: 0,0:06:31.64,0:06:33.52,Default,,0,0,0,,I'll lure him with this piece first.
+Dialogue: 0,0:06:33.60,0:06:34.76,Default,,0,0,0,,After that I'll--
+Dialogue: 0,0:06:34.84,0:06:38.00,Default,,0,0,0,,Grandpa, don't say your plans out loud!\NEveryone can hear you.
+Dialogue: 0,0:06:38.08,0:06:40.44,Default,,0,0,0,,Really? Was I thinking aloud?
+Dialogue: 0,0:06:43.36,0:06:45.72,Default,,0,0,0,,I already know your strategy, Tok Aba!
+Dialogue: 0,0:06:46.80,0:06:48.88,Default,,0,0,0,,{\i1}It's okay, I'll modify my strategy.{\i0}
+Dialogue: 0,0:06:48.96,0:06:50.56,Default,,0,0,0,,-Let him--\N-Grandpa!
+Dialogue: 0,0:06:51.96,0:06:53.36,Default,,0,0,0,,Was I thinking aloud again?
+Dialogue: 0,0:06:59.60,0:07:00.80,Default,,0,0,0,,What happened here?
+Dialogue: 0,0:07:01.40,0:07:02.32,Default,,0,0,0,,Yaya is awake!
+Dialogue: 0,0:07:02.40,0:07:04.24,Default,,0,0,0,,Here, take this!
+Dialogue: 0,0:07:05.76,0:07:08.20,Default,,0,0,0,,-Ouch!\N-Here! Take this!
+Dialogue: 0,0:07:09.28,0:07:10.96,Default,,0,0,0,,Huh? Looking to buy something?
+Dialogue: 0,0:07:15.16,0:07:17.68,Default,,0,0,0,,I am Super Probe!
+Dialogue: 0,0:07:17.76,0:07:19.16,Default,,0,0,0,,He upgraded to King!
+Dialogue: 0,0:07:25.88,0:07:27.28,Default,,0,0,0,,Taste this!
+Dialogue: 0,0:07:31.24,0:07:33.00,Default,,0,0,0,,Tasty, two pieces at once!
+Dialogue: 0,0:07:33.08,0:07:36.64,Default,,0,0,0,,Oh no! Make me retreat, Tok Aba! Please!
+Dialogue: 0,0:07:37.56,0:07:38.60,Default,,0,0,0,,Patience, Gopal.
+Dialogue: 0,0:07:38.68,0:07:41.20,Default,,0,0,0,,See my strategy unfold!
+Dialogue: 0,0:07:41.28,0:07:43.28,Default,,0,0,0,,Food Transformation Blasts!
+Dialogue: 0,0:07:47.60,0:07:48.76,Default,,0,0,0,,What happened to me?
+Dialogue: 0,0:07:50.24,0:07:51.72,Default,,0,0,0,,Change me back!
+Dialogue: 0,0:07:52.76,0:07:53.96,Default,,0,0,0,,How's that?
+Dialogue: 0,0:07:54.04,0:07:56.00,Default,,0,0,0,,He's already captured Super Probe?
+Dialogue: 0,0:07:57.08,0:07:59.68,Default,,0,0,0,,Curse you! You ate my King piece!
+Dialogue: 0,0:08:00.84,0:08:02.16,Default,,0,0,0,,Not bad.
+Dialogue: 0,0:08:02.24,0:08:04.80,Default,,0,0,0,,He's getting close to my level.
+Dialogue: 0,0:08:05.64,0:08:08.04,Default,,0,0,0,,You talk too much. Take this!
+Dialogue: 0,0:08:09.96,0:08:12.04,Default,,0,0,0,,Hurry, Tok! Capture Adu Du's piece!
+Dialogue: 0,0:08:12.12,0:08:13.44,Default,,0,0,0,,Capture me?
+Dialogue: 0,0:08:14.68,0:08:18.88,Default,,0,0,0,,Sleep Monster!\NTurn me into Super Adu Du Du Du!
+Dialogue: 0,0:08:18.96,0:08:22.00,Default,,0,0,0,,So I can smash BoBoiBoy into pieces!
+Dialogue: 0,0:08:27.20,0:08:29.12,Default,,0,0,0,,King upgrade!
+Dialogue: 0,0:08:29.20,0:08:30.84,Default,,0,0,0,,Witness me!
+Dialogue: 0,0:08:33.08,0:08:35.44,Default,,0,0,0,,Tall and handsome!
+Dialogue: 0,0:08:41.56,0:08:43.20,Default,,0,0,0,,That's a tall head!
+Dialogue: 0,0:08:45.16,0:08:47.36,Default,,0,0,0,,Why does this keep happening?
+Dialogue: 0,0:08:48.32,0:08:49.48,Default,,0,0,0,,Awesome.
+Dialogue: 0,0:08:51.96,0:08:53.68,Default,,0,0,0,,Capture it, then. Or be captured.
+Dialogue: 0,0:08:56.52,0:08:59.20,Default,,0,0,0,,Head Box Butt!
+Dialogue: 0,0:09:05.00,0:09:06.12,Default,,0,0,0,,Do you like that?
+Dialogue: 0,0:09:06.20,0:09:08.40,Default,,0,0,0,,Oh no! What are we going to do?
+Dialogue: 0,0:09:08.48,0:09:10.12,Default,,0,0,0,,He already has Super Adu Du Du Du!
+Dialogue: 0,0:09:10.20,0:09:12.60,Default,,0,0,0,,Capture all the remaining pieces!
+Dialogue: 0,0:09:23.60,0:09:25.08,Default,,0,0,0,,Capture!
+Dialogue: 0,0:09:27.24,0:09:30.24,Default,,0,0,0,,Amazing. I'm so amazing!
+Dialogue: 0,0:09:33.88,0:09:35.08,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:09:35.16,0:09:36.24,Default,,0,0,0,,You fell into my trap!
+Dialogue: 0,0:09:37.56,0:09:39.44,Default,,0,0,0,,Lightning Bolt!
+Dialogue: 0,0:09:46.08,0:09:47.24,Default,,0,0,0,,Come on, your turn.
+Dialogue: 0,0:09:50.04,0:09:51.44,Default,,0,0,0,,Curse you!
+Dialogue: 0,0:09:51.52,0:09:54.12,Default,,0,0,0,,Too scared to move?\NHere, allow me to do it.
+Dialogue: 0,0:09:54.20,0:09:56.28,Default,,0,0,0,,-Capture it!\N-Capture it!
+Dialogue: 0,0:09:56.36,0:09:59.40,Default,,0,0,0,,Winning Move!
+Dialogue: 0,0:10:05.24,0:10:07.12,Default,,0,0,0,,My eyes!
+Dialogue: 0,0:10:07.20,0:10:09.24,Default,,0,0,0,,Yeah! Tok Aba wins!
+Dialogue: 0,0:10:09.32,0:10:11.52,Default,,0,0,0,,Yeah! Awesome!
+Dialogue: 0,0:10:12.48,0:10:14.84,Default,,0,0,0,,If I had been playing,
+Dialogue: 0,0:10:14.92,0:10:16.76,Default,,0,0,0,,we could've won faster!
+Dialogue: 0,0:10:20.40,0:10:22.40,Default,,0,0,0,,No matter.
+Dialogue: 0,0:10:22.48,0:10:24.24,Default,,0,0,0,,Good job, Tok Aba. Good job.
+Dialogue: 0,0:10:24.88,0:10:26.76,Default,,0,0,0,,The second round is won by…
+Dialogue: 0,0:10:31.76,0:10:33.36,Default,,0,0,0,,Don't get too cocky!
+Dialogue: 0,0:10:33.44,0:10:35.12,Default,,0,0,0,,There's still one more game!
+Dialogue: 0,0:10:35.20,0:10:39.20,Default,,0,0,0,,I will use\Nmy super ultra-secret checker moves!
+Dialogue: 0,0:10:39.28,0:10:41.00,Default,,0,0,0,,Get ready!
+Dialogue: 0,0:10:41.08,0:10:43.68,Default,,0,0,0,,Oh, I'm ready, just waiting on you.
+Dialogue: 0,0:10:44.48,0:10:46.24,Default,,0,0,0,,You're pretty confident there.
+Dialogue: 0,0:10:46.32,0:10:48.12,Default,,0,0,0,,Just you wait!
+Dialogue: 0,0:10:59.24,0:11:00.92,Default,,0,0,0,,Why are there three Super Probes?
+Dialogue: 0,0:11:01.00,0:11:02.48,Default,,0,0,0,,He wants to cheat here, Tok!
+Dialogue: 0,0:11:03.32,0:11:06.16,Default,,0,0,0,,-He must be afraid of losing.\N-Me? Scared?
+Dialogue: 0,0:11:06.24,0:11:10.36,Default,,0,0,0,,If you're not, why do you have\Nthree King pieces this early in the game?
+Dialogue: 0,0:11:10.44,0:11:12.64,Default,,0,0,0,,Three? There are four, actually.
+Dialogue: 0,0:11:12.72,0:11:14.72,Default,,0,0,0,,Don't you see that tall-headed guy?
+Dialogue: 0,0:11:15.52,0:11:17.68,Default,,0,0,0,,You're right! This is unfair!
+Dialogue: 0,0:11:17.76,0:11:21.28,Default,,0,0,0,,I don't care what you think.\NIs this your dream or my dream?
+Dialogue: 0,0:11:21.36,0:11:23.52,Default,,0,0,0,,Oh, playing dirty, huh?
+Dialogue: 0,0:11:23.60,0:11:26.24,Default,,0,0,0,,It's fine, I won't give you any chances!
+Dialogue: 0,0:11:27.16,0:11:28.40,Default,,0,0,0,,Chances, schmances!
+Dialogue: 0,0:11:28.48,0:11:31.00,Default,,0,0,0,,I already have four King pieces.
+Dialogue: 0,0:11:31.08,0:11:32.28,Default,,0,0,0,,I can't lose.
+Dialogue: 0,0:11:32.36,0:11:34.80,Default,,0,0,0,,Really? It's not good to play unfairly,\Nyou know!
+Dialogue: 0,0:11:34.88,0:11:37.92,Default,,0,0,0,,It doesn't matter if we cheat\Nas long we win this!
+Dialogue: 0,0:11:38.00,0:11:41.28,Default,,0,0,0,,You shameless square-head!
+Dialogue: 0,0:11:42.04,0:11:44.56,Default,,0,0,0,,I'm hearing shrill voices\Nthat sound afraid of losing!
+Dialogue: 0,0:11:45.32,0:11:48.00,Default,,0,0,0,,You talk big for a cheater.\NCome on, get a move on.
+Dialogue: 0,0:11:48.08,0:11:51.48,Default,,0,0,0,,Orange Dragon Move!
+Dialogue: 0,0:11:56.04,0:11:57.48,Default,,0,0,0,,Must you really act that way?
+Dialogue: 0,0:11:57.56,0:11:59.56,Default,,0,0,0,,Look at Tok Aba. He's calm and collected.
+Dialogue: 0,0:11:59.64,0:12:03.20,Default,,0,0,0,,Rooster Smash Attack!
+Dialogue: 0,0:12:06.28,0:12:10.16,Default,,0,0,0,,They're like 5 times 2 and 2 times 5.\NExactly the same, and both are 12.
+Dialogue: 0,0:12:10.24,0:12:12.16,Default,,0,0,0,,I thought it was ten?
+Dialogue: 0,0:12:12.92,0:12:14.52,Default,,0,0,0,,No wonder he got a C.
+Dialogue: 0,0:12:16.76,0:12:19.56,Default,,0,0,0,,Red Dragon Stance!
+Dialogue: 0,0:12:23.76,0:12:25.44,Default,,0,0,0,,Your calculations are wrong!
+Dialogue: 0,0:12:25.52,0:12:28.56,Default,,0,0,0,,Two-Headed Dragon Move!
+Dialogue: 0,0:12:30.16,0:12:31.16,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:12:33.52,0:12:34.64,Default,,0,0,0,,Chicken versus dragon.
+Dialogue: 0,0:12:34.72,0:12:36.32,Default,,0,0,0,,Of course the dragon wins!
+Dialogue: 0,0:12:36.40,0:12:38.84,Default,,0,0,0,,It's not decided yet. Have a look at this!
+Dialogue: 0,0:12:38.92,0:12:42.52,Default,,0,0,0,,Sweet and Sour Chicken Attack!
+Dialogue: 0,0:12:43.12,0:12:44.32,Default,,0,0,0,,The taste of resentment!
+Dialogue: 0,0:12:45.00,0:12:46.48,Default,,0,0,0,,The taste of giving up!
+Dialogue: 0,0:12:47.12,0:12:49.72,Default,,0,0,0,,And finally, the taste of defeat!
+Dialogue: 0,0:12:50.28,0:12:52.44,Default,,0,0,0,,What? This can't be!
+Dialogue: 0,0:12:54.16,0:12:55.60,Default,,0,0,0,,Did you like the taste?
+Dialogue: 0,0:12:56.76,0:12:59.64,Default,,0,0,0,,I'm losing\Neven though I had four King pieces?
+Dialogue: 0,0:13:01.04,0:13:03.20,Default,,0,0,0,,Your biggest mistake
+Dialogue: 0,0:13:03.28,0:13:06.72,Default,,0,0,0,,is not learning to play from me!
+Dialogue: 0,0:13:07.92,0:13:09.96,Default,,0,0,0,,Wasn't it me who taught you just now?
+Dialogue: 0,0:13:10.04,0:13:12.12,Default,,0,0,0,,That doesn't count!
+Dialogue: 0,0:13:12.20,0:13:13.80,Default,,0,0,0,,Why doesn't that count?
+Dialogue: 0,0:13:13.88,0:13:16.80,Default,,0,0,0,,Oh no, the dream world is collapsing!
+Dialogue: 0,0:13:16.88,0:13:18.92,Default,,0,0,0,,It must be connected\Nwith that lizard there!
+Dialogue: 0,0:13:19.00,0:13:21.40,Default,,0,0,0,,Enough! Capture all of Tok Aba's pieces!
+Dialogue: 0,0:13:21.48,0:13:24.08,Default,,0,0,0,,Festive Dragon Move!
+Dialogue: 0,0:13:25.12,0:13:26.48,Default,,0,0,0,,Super Probe, attacking!
+Dialogue: 0,0:13:28.52,0:13:30.44,Default,,0,0,0,,There are no festivals currently.
+Dialogue: 0,0:13:30.52,0:13:32.60,Default,,0,0,0,,Poverty Poultry Piece!
+Dialogue: 0,0:13:33.44,0:13:35.16,Default,,0,0,0,,Working all day to get today's food.
+Dialogue: 0,0:13:36.24,0:13:38.28,Default,,0,0,0,,Working all night to eat all you can!
+Dialogue: 0,0:13:38.88,0:13:40.92,Default,,0,0,0,,Shouldn't it be,\N"Living from hand to mouth"?
+Dialogue: 0,0:13:41.00,0:13:43.36,Default,,0,0,0,,Why do my pieces keep getting captured?
+Dialogue: 0,0:13:45.12,0:13:47.08,Default,,0,0,0,,Why are the tremors getting worse?
+Dialogue: 0,0:13:50.12,0:13:52.20,Default,,0,0,0,,We have to defeat him quickly!
+Dialogue: 0,0:13:52.28,0:13:53.88,Default,,0,0,0,,If not, it'll get worse!
+Dialogue: 0,0:13:55.68,0:13:58.40,Default,,0,0,0,,Secret Dragon King Stance!
+Dialogue: 0,0:13:58.48,0:14:01.80,Default,,0,0,0,,Smashed Chicken Attack!
+Dialogue: 0,0:14:10.28,0:14:12.60,Default,,0,0,0,,What? You're cheating!
+Dialogue: 0,0:14:12.68,0:14:13.84,Default,,0,0,0,,King upgrade!
+Dialogue: 0,0:14:16.12,0:14:19.64,Default,,0,0,0,,Dragon… Wisdom… Whatever!
+Dialogue: 0,0:14:20.40,0:14:22.32,Default,,0,0,0,,Take this!
+Dialogue: 0,0:14:26.56,0:14:29.72,Default,,0,0,0,,As long as I'm around,\Nthere is hope for us!
+Dialogue: 0,0:14:30.52,0:14:32.96,Default,,0,0,0,,What hope will you have\Nif you're caught in a trap?
+Dialogue: 0,0:14:33.04,0:14:34.56,Default,,0,0,0,,Caught in a trap?
+Dialogue: 0,0:14:35.32,0:14:38.60,Default,,0,0,0,,Chicken Scratch Attack!
+Dialogue: 0,0:14:46.24,0:14:48.92,Default,,0,0,0,,-Finish him!\N-Powerful Scratches!
+Dialogue: 0,0:14:51.00,0:14:52.64,Default,,0,0,0,,Hey, that hurts!
+Dialogue: 0,0:14:55.08,0:14:56.80,Default,,0,0,0,,-Yes! We won!\N-Yes! We won!
+Dialogue: 0,0:14:56.88,0:14:58.08,Default,,0,0,0,,Believe it!
+Dialogue: 0,0:15:00.16,0:15:01.60,Default,,0,0,0,,You have lost.
+Dialogue: 0,0:15:02.92,0:15:04.64,Default,,0,0,0,,Curse it all!
+Dialogue: 0,0:15:06.28,0:15:09.92,Default,,0,0,0,,-Ouch, my leg!\N-Master!
+Dialogue: 0,0:15:10.00,0:15:12.36,Default,,0,0,0,,Why would you knock me down as well?
+Dialogue: 0,0:15:14.48,0:15:16.24,Default,,0,0,0,,You useless monitor lizard!
+Dialogue: 0,0:15:16.32,0:15:19.68,Default,,0,0,0,,Not only did you cheat,\Nbut you're also a sore loser!
+Dialogue: 0,0:15:19.76,0:15:23.12,Default,,0,0,0,,Silence! Sleeping Wave!
+Dialogue: 0,0:15:34.56,0:15:36.48,Default,,0,0,0,,Me too?
+Dialogue: 0,0:15:37.00,0:15:38.80,Default,,0,0,0,,This shouldn't be…
+Dialogue: 0,0:15:39.68,0:15:41.72,Default,,0,0,0,,It hurts…
+Dialogue: 0,0:15:42.44,0:15:43.56,Default,,0,0,0,,Master!
+Dialogue: 0,0:15:45.08,0:15:46.28,Default,,0,0,0,,Trash! All of you!
+Dialogue: 0,0:15:46.36,0:15:48.64,Default,,0,0,0,,Lightning Bolt!
+Dialogue: 0,0:15:52.96,0:15:56.28,Default,,0,0,0,,Your puny powers won't work on me!
+Dialogue: 0,0:15:59.36,0:16:00.40,Default,,0,0,0,,Master!
+Dialogue: 0,0:16:01.04,0:16:05.60,Default,,0,0,0,,Are you giving your final speech\Nbefore I wipe you all out?
+Dialogue: 0,0:16:06.88,0:16:08.04,Default,,0,0,0,,Be my guest.
+Dialogue: 0,0:16:08.80,0:16:10.24,Default,,0,0,0,,Yes, Master!
+Dialogue: 0,0:16:10.32,0:16:13.40,Default,,0,0,0,,I don't have much time…
+Dialogue: 0,0:16:13.48,0:16:15.64,Default,,0,0,0,,No! You can't leave me, Master!
+Dialogue: 0,0:16:17.56,0:16:19.84,Default,,0,0,0,,Heed my words, young man…
+Dialogue: 0,0:16:19.92,0:16:22.60,Default,,0,0,0,,Shatter the veranda of evil!
+Dialogue: 0,0:16:22.68,0:16:25.72,Default,,0,0,0,,And wave the flag of justice!
+Dialogue: 0,0:16:25.80,0:16:29.72,Default,,0,0,0,,Never ever let your eyes be filled with--
+Dialogue: 0,0:16:29.80,0:16:32.80,Default,,0,0,0,,You talk too much for a dying man!
+Dialogue: 0,0:16:35.32,0:16:38.08,Default,,0,0,0,,Here. Take this.
+Dialogue: 0,0:16:39.64,0:16:42.48,Default,,0,0,0,,I bequeath to you my belt.
+Dialogue: 0,0:16:42.56,0:16:45.32,Default,,0,0,0,,Teach that Komodo lizard a lesson!
+Dialogue: 0,0:16:45.40,0:16:48.56,Default,,0,0,0,,But you'll lose your powers forever!
+Dialogue: 0,0:16:51.68,0:16:55.04,Default,,0,0,0,,My powers may disappear,
+Dialogue: 0,0:16:55.12,0:16:59.64,Default,,0,0,0,,but the pulse of justice will be with me
+Dialogue: 0,0:16:59.72,0:17:02.44,Default,,0,0,0,,until the end.
+Dialogue: 0,0:17:04.52,0:17:06.08,Default,,0,0,0,,No!
+Dialogue: 0,0:17:06.16,0:17:08.36,Default,,0,0,0,,Master!
+Dialogue: 0,0:17:13.88,0:17:15.84,Default,,0,0,0,,How dare you, Sleep Monster!
+Dialogue: 0,0:17:15.92,0:17:20.32,Default,,0,0,0,,Enlargement Transformation!
+Dialogue: 0,0:17:26.04,0:17:29.76,Default,,0,0,0,,I will punish you,\Nfor justice and for my master!
+Dialogue: 0,0:17:29.84,0:17:32.00,Default,,0,0,0,,Wow! Awesome, Gopal!
+Dialogue: 0,0:17:35.76,0:17:36.64,Default,,0,0,0,,Give me a moment.
+Dialogue: 0,0:17:40.40,0:17:42.04,Default,,0,0,0,,How about you fight, BoBoiBoy?
+Dialogue: 0,0:17:42.12,0:17:43.52,Default,,0,0,0,,Why me?
+Dialogue: 0,0:17:44.20,0:17:45.96,Default,,0,0,0,,I'm not sure if I can win.
+Dialogue: 0,0:17:46.04,0:17:47.92,Default,,0,0,0,,You're all talk.
+Dialogue: 0,0:17:48.00,0:17:49.52,Default,,0,0,0,,Really? Fine, give that to me.
+Dialogue: 0,0:17:50.36,0:17:52.96,Default,,0,0,0,,Enlargement Transformation!
+Dialogue: 0,0:17:54.28,0:17:55.76,Default,,0,0,0,,Sleeping Wave!
+Dialogue: 0,0:17:55.84,0:17:57.20,Default,,0,0,0,,Lightning Bolt!
+Dialogue: 0,0:18:06.48,0:18:08.52,Default,,0,0,0,,I know all your attacks!
+Dialogue: 0,0:18:08.60,0:18:11.40,Default,,0,0,0,,All of them?\NYou haven't seen this one yet!
+Dialogue: 0,0:18:11.48,0:18:14.16,Default,,0,0,0,,Ticktock-Ticktock Clock!
+Dialogue: 0,0:18:15.20,0:18:17.48,Default,,0,0,0,,What kind of watch is that?\NAre you giving it to me?
+Dialogue: 0,0:18:17.56,0:18:20.40,Default,,0,0,0,,Observe…
+Dialogue: 0,0:18:24.72,0:18:26.96,Default,,0,0,0,,Just look at it, BoBoiBoy.
+Dialogue: 0,0:18:33.52,0:18:36.52,Default,,0,0,0,,I will do your bidding.
+Dialogue: 0,0:18:45.52,0:18:46.64,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:18:48.68,0:18:50.12,Default,,0,0,0,,Go to sleep.
+Dialogue: 0,0:18:50.20,0:18:52.16,Default,,0,0,0,,I'm so sleepy…
+Dialogue: 0,0:18:52.24,0:18:55.56,Default,,0,0,0,,Yesterday, you worked until 4:00 a.m.
+Dialogue: 0,0:18:55.64,0:18:59.00,Default,,0,0,0,,I'm still just a kid!
+Dialogue: 0,0:18:59.08,0:19:01.00,Default,,0,0,0,,-I don't have a job yet!\N-Oh no!
+Dialogue: 0,0:19:01.08,0:19:04.24,Default,,0,0,0,,BoBoiBoy Elemental Split!
+Dialogue: 0,0:19:09.36,0:19:12.56,Default,,0,0,0,,BoBoiBoy Combo Movement!
+Dialogue: 0,0:19:12.64,0:19:14.16,Default,,0,0,0,,Wait just a second!
+Dialogue: 0,0:19:14.24,0:19:15.64,Default,,0,0,0,,Flying Tornado!
+Dialogue: 0,0:19:18.52,0:19:20.44,Default,,0,0,0,,Put me down!
+Dialogue: 0,0:19:24.64,0:19:28.60,Default,,0,0,0,,Earth Upward!
+Dialogue: 0,0:19:34.52,0:19:36.28,Default,,0,0,0,,BoBoiBoy Thunderstorm!
+Dialogue: 0,0:19:39.00,0:19:40.84,Default,,0,0,0,,No!
+Dialogue: 0,0:19:49.08,0:19:50.44,Default,,0,0,0,,I'm awake!
+Dialogue: 0,0:19:50.52,0:19:52.16,Default,,0,0,0,,BoBoiBoy must've won!
+Dialogue: 0,0:19:52.24,0:19:54.28,Default,,0,0,0,,Yaya! Ying! Where are you guys?
+Dialogue: 0,0:19:55.72,0:19:57.72,Default,,0,0,0,,Powerful Punch!
+Dialogue: 0,0:19:57.80,0:19:59.72,Default,,0,0,0,,Speed Kick!
+Dialogue: 0,0:20:05.28,0:20:07.08,Default,,0,0,0,,Banana Ball Transmutation!
+Dialogue: 0,0:20:08.52,0:20:09.72,Default,,0,0,0,,Help!
+Dialogue: 0,0:20:09.80,0:20:13.04,Default,,0,0,0,,Repentance Whip!
+Dialogue: 0,0:20:19.04,0:20:20.76,Default,,0,0,0,,Master!
+Dialogue: 0,0:20:20.84,0:20:22.84,Default,,0,0,0,,Are you still alive?
+Dialogue: 0,0:20:23.84,0:20:26.00,Default,,0,0,0,,Of course I'm still alive!
+Dialogue: 0,0:20:26.08,0:20:28.24,Default,,0,0,0,,I thought you said you were done for.
+Dialogue: 0,0:20:28.32,0:20:31.28,Default,,0,0,0,,Yes, I was done for the day,
+Dialogue: 0,0:20:31.36,0:20:33.24,Default,,0,0,0,,but not dead forever!
+Dialogue: 0,0:20:33.32,0:20:36.52,Default,,0,0,0,,My leg was hurt really bad\Nwhen it got crushed.
+Dialogue: 0,0:20:36.60,0:20:40.68,Default,,0,0,0,,It wasn't that bad.\NYour legs were only crushed a tiny bit.
+Dialogue: 0,0:20:40.76,0:20:43.92,Default,,0,0,0,,What did you say? Were you in my shoes?
+Dialogue: 0,0:20:44.00,0:20:46.28,Default,,0,0,0,,I have no legs, so I have no shoes.
+Dialogue: 0,0:20:46.36,0:20:48.04,Default,,0,0,0,,Of course you don't.
+Dialogue: 0,0:20:48.12,0:20:49.52,Default,,0,0,0,,Where's BoBoiBoy?
+Dialogue: 0,0:20:51.16,0:20:53.72,Default,,0,0,0,,Hey, move over.\NI'm trying to use my powers.
+Dialogue: 0,0:20:53.80,0:20:56.52,Default,,0,0,0,,Hurry! Adu Du and Probe are getting away!
+Dialogue: 0,0:21:01.72,0:21:03.28,Default,,0,0,0,,Keep on blowing, Probe! Blow!
+Dialogue: 0,0:21:05.68,0:21:08.20,Default,,0,0,0,,Finally, we've managed to run\Nfrom them as far as we can.
+Dialogue: 0,0:21:08.28,0:21:10.68,Default,,0,0,0,,Yes, time to free ourselves!
+Dialogue: 0,0:21:15.00,0:21:18.28,Default,,0,0,0,,Why did you have\Nto pop the bubble over here?
+Dialogue: 0,0:21:18.36,0:21:20.48,Default,,0,0,0,,I'm sorry, Mr. Boss!
+Dialogue: 0,0:21:28.56,0:21:31.88,Default,,0,0,0,,{\i1}It doesn't matter if the skies are gray{\i0}
+Dialogue: 0,0:21:31.96,0:21:36.16,Default,,0,0,0,,{\i1}C'mon, everybody, let's go out anyway{\i0}
+Dialogue: 0,0:21:36.68,0:21:41.52,Default,,0,0,0,,{\an8}{\i1}We'll take on anything that comes our way{\i0}
+Dialogue: 0,0:21:42.04,0:21:44.72,Default,,0,0,0,,{\an8}{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:44.80,0:21:48.28,Default,,0,0,0,,{\an8}{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:48.36,0:21:51.68,Default,,0,0,0,,{\an8}{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:52.20,0:21:55.28,Default,,0,0,0,,{\an8}{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:55.36,0:21:58.64,Default,,0,0,0,,{\an8}{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:58.72,0:22:00.92,Default,,0,0,0,,Subtitle translation by:
